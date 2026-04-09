@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generator codziennych wyzwań</title>
+  <link rel="stylesheet" href="style.css" /> <link rel="shortcut icon" href="reach.png" type="image/x-icon">
+</head>
+<body>
+    <header class="lewa">
+      <h1>Generator Codziennych Wyzwań</h1> 
+      <br>
+      <p>Wylosuj dzienne wyzwanie i rozwijaj swoje nawyki!</p> 
+
+      <section id="statystyki" class="statystyki"> 
+        <h3>Statystyki dzisiejszych wyzwań</h3>
+        <img src="flag.png" >
+      
+      <p>Ukończone: <span id="ukonczone">0</span></p>
+      <p>Pozostało: <span id="pozostalo">20</span></p>
+      <p>Postęp: <span id="postep">0</span>%</p>
+
+      </section>
+    </header>
+
+  <main class="kontener">
+  <section class="wyzwania">
+
+      <button id="losuj" class="przycisk glowny">Wylosuj wyzwanie</button> 
+      <div id="wyzwanie" class="pole ukryte">
+        <h2>Twoje dzisiejsze wyzwanie:</h2>
+        <p id="tresc"></p> <div class="akcje">
+          <button id="gotowe" class="przycisk sukces">Ukończone</button>
+          <button id="nowe" class="przycisk boczne ukryte">Losuj nowe</button>
+        </div>
+
+        <div id="sukces" class="gratulacje ukryte">
+            <p>Gratulacje! Wyzwanie wykonane!</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="przelacznik">
+      <button id="historia" class="przycisk ramka ukryte">Pokaż historię</button>
+       <button id="wyczysc" class="przycisk czysc ukryte">Wyczyść historię</button>
+    </section>
+
+    <section id="archiwum" class="historia ukryte">
+      <h3>Historia ukończonych wyzwań</h3>
+      <ul id="lista"></ul> </section>
+
+   <footer> <hr id="stopka">
+    <ul class="nawigacja">
+        <li><a href="konto_uzytkownik.php">Strona główna</a></li>
+        <li><a href="onas.php">O nas</a></li>
+        <li><a href="kontakt.php">Kontakt</a></li>
+        <li><a href="pdf/przykladowy-plik.pdf" download>Regulamin (PDF)</a></li>
+        <li><a href="pdf/przykladowy-plik.pdf" download>Polityka prywatności (PDF)</a></li>
+    </ul>
+    <p>© 2026 wszystkie prawa są zastrzeżone</p>
+</footer>
+  </main>
+
+  <script src="script.js"></script> </body>
+</html>

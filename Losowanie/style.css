@@ -1,0 +1,369 @@
+/* usuwam domyślne marginesy i odstępy ze wszystkich elementów */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* sekcja statystyk */
+.statystyki {
+  max-width: 420px;
+  padding-top: 300px;
+  color: #5f5870;
+  animation: fadeInUp 0.9s ease;
+}
+
+/* nagłówek statystyk */
+.statystyki h3 {
+  font-size: 30px; /*czcionka*/
+  margin-bottom: 18px; /* odstęp pod spodem */
+  color: #5f5870; /* kolor czcionki */
+  text-align: left; /* wyśrodkowanie */
+}
+
+/* pojedynczy wiersz statystyk */
+.statystyki p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  font-size: 22px; /*czcionka*/
+  color: #475569; /* kolor czcionki */
+}
+
+/* liczby w statystykach */
+.statystyki span {
+  font-weight: bold; /* pogrubienie */
+  font-size: 25px; /*czcionka*/
+}
+
+/* ustawienia całej strony */
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif; /* czcionka na stronie */
+  min-height: 1100px; /* minimalna wysokość  */
+  background: #f8fafc; /* tło */
+  color: #1e293b; /* kolor czcionki */
+  display: flex; /* używam flexa do ustawienia elementów */
+  justify-content: space-between; /* rozstawienie na boki */
+  align-items: flex-start; /* elementy zaczynają się od góry */
+  padding: 40px 50px; /* odstęp od krawędzi strony */
+  gap: 40px; /* odstęp między lewą a prawą częścią */
+}
+
+/* sekcja nagłówka */
+.lewa {
+  width: 51%; /* lewa część ekranu */
+  animation: fadeIn 0.9s ease; /* pojawienie się */
+}
+
+/* główny napis */
+.lewa h1 {
+  font-size: 95px; /*czcionka rozmiar*/
+  font-weight: bold; /* pogrubienie */
+  line-height: 1.05; /* wysokość linii */
+  margin-bottom: 18px; /* odstęp pod nagłówkiem */
+  color: #7b88a3; /*czcionka kolor*/
+}
+
+/* tekst pod nagłówkiem */
+.lewa p {
+  font-size: 22px; /* rozmiar tekstu */
+  max-width: 360px; /* szerokość akapitu */
+  color: #64748b; /* kolor */
+}
+
+/* główny kontener*/
+.kontener {
+  width: 49%; /* zajmuje prawą część */
+  max-width: 700px; /*szerokosc*/
+  text-align: center; /* tekst ustawiony na środek */
+  padding-top: 20px; /* lekkie odsunięcie od góry */
+}
+
+/* karta wyzwania i sekcja historii */
+.wyzwania,
+.historia {
+  padding: 20px 10px; /* odstępy wewnątrz */
+  margin-bottom: 30px; /* odstęp na dole */
+  animation: fadeInUp 0.9s ease; /* pojawienie się do góry */
+}
+
+/* nagłówek wewnątrz boxa z wyzwaniem */
+#wyzwanie h2 {
+  padding-top: 40px; /* odstęp od góry */
+  font-size: 25px; /*czcionka*/
+  margin-bottom: 20px; /* odstęp na dole */
+  color: #64748b; /*czcionka color*/
+}
+
+/* tekst z wylosowanym wyzwaniem */
+#tresc {
+  padding-top: 30px; /* odstęp od góry */
+  font-size: 40px; /*czcionka*/
+  font-weight: bold; /* pogrubienie */
+  color: #7c6f8f; /* color */
+  margin-bottom: 25px; /* odstęp pod tekstem */
+  transition: all 0.3s ease; /* płynna zmiana stylu */
+}
+
+/* styl tekstu po ukończeniu wyzwania */
+.ukonczony {
+  color: #7c6f8f; /*czcionka color*/
+  border-bottom: 4px solid #7c6f8f; /* ozdobna linia pod tekstem */
+  display: inline-block; /* żeby border był tylko pod tekstem */
+  padding-bottom: 8px; /* odstęp między tekstem a linią */
+}
+
+/* kontener na przyciski */
+.akcje {
+  display: flex; /* przyciski ustawione obok siebie */
+  justify-content: center; /* wyśrodkowane */
+  gap: 15px; /* odstęp między nimi */
+  flex-wrap: wrap; /* jak braknie miejsca, przejdą niżej */
+  margin-bottom: 20px; /* odstęp pod przyciskami */
+}
+
+/* wspólny styl dla wszystkich przycisków */
+.przycisk {
+  border: none; /* bez obramowania */
+  border-radius: 999px; /* mocno zaokrąglone przyciski */
+  padding: 16px 28px; /* wielkość przycisku */
+  font-size: 20px; /*czcionka*/
+  font-weight: bold; /* pogrubiony tekst */
+  cursor: pointer; /* po najechaniu pokazuje rękę */
+  transition: all 0.5s ease; /* animacja */
+  box-shadow: 0 11px 11px rgba(71, 85, 105, 0.16); /* cień */
+}
+
+/* efekt po najechaniu myszką */
+.przycisk:hover {
+  transform: translateY(-2px) scale(1.03); /* unosi i powiększa przycisk */
+}
+
+/* przyciski główne i boczne */
+.glowny,
+.boczne {
+  color: #ffffff; /* color czcionki */
+  background: linear-gradient(90deg, #a8b8cc, #8fa2b8, #7c8ea3); /* gradient */
+}
+
+/* przycisk ukończenia*/
+.sukces {
+  color: #ffffff; /*color czcionki*/
+  background: linear-gradient(90deg, #a8b8cc, #8fa2b8, #7c8ea3); /* gradient */
+}
+
+/* przycisk od historii */
+.ramka {
+  background: #ffffff; /* tło */
+  color: #475569; /*czcionka*/
+  border: 2px solid #a8b8cc; /*obramowaniw */
+}
+
+/* przycisk czyszczenia */
+.czysc {
+  color: #ffffff;
+  background: linear-gradient(90deg, #a8b8cc, #8fa2b8, #7c8ea3);
+}
+
+/* komunikat po ukończeniu wyzwania */
+.gratulacje {
+  margin-top: 20px; /* odstęp od góry */
+  padding: 18px; /* odstęp wewnątrz */
+  border-radius: 18px; /* zaokrąglone rogi */
+  background: #f5f3f8; /* bardzo jasne tło */
+  border: 2px solid #d8cfe3; /* obramowanie linia ciagla*/
+  color: #5f5870; /* kolor czcionki */
+  font-size: 20px; /*czcionka*/
+  animation: fadeIn 0.5s ease; /* pojawienie się */
+}
+
+/* sekcja z przyciskiem do pokazywania historii */
+.przelacznik {
+  margin-bottom: 20px; /* odstęp pod spodem */
+}
+
+/* nagłówek historii */
+.historia h3 {
+  font-size: 30px; /*czcionka*/
+  margin-bottom: 20px; /* odstęp pod spodem */
+  color: #334155; /* kolor czcionki */
+}
+
+/* lista historii */
+#lista {
+  list-style: none; /* bez kropek */
+  text-align: left; /* tekst wyrównany do lewej */
+  margin-bottom: 20px; /* odstęp pod listą */
+}
+
+/* pojedynczy element historii */
+#lista li {
+  background: #f8fafc; /* tło */
+  border-left: 5px solid #b8a9c9; /* ozdobny pasek z lewej */
+  padding: 15px 18px; /* odstępy w środku */
+  border-radius: 14px; /* zaokrąglenie */
+  margin-bottom: 12px; /* odstęp między elementami */
+  font-size: 20px; /*czcionka*/
+  color: #334155; /* kolor czcionki */
+}
+
+/* tekst stopki */
+footer {
+  margin-top: 30px; /* odstęp od góry */
+  color: #64748b; /* kolor czcionki */
+  font-size: 18px; /*czcionka*/
+  line-height: 1.8; /* wysokość linii */
+  animation: fadeIn 1s ease; /* pojawienie się */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* linia w stopce */
+#stopka {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* lista linków w stopce */
+.nawigacja {
+  list-style: none; /* bez kropek */
+  display: flex; /* elementy obok siebie */
+  justify-content: center; /* wyśrodkowanie */
+  flex-wrap: wrap; /* zawijanie do kolejnego wiersza */
+  gap: 18px; /* odstęp między linkami */
+  margin-bottom: 15px; /* odstęp pod listą */
+}
+
+/* linki w stopce */
+.nawigacja li a {
+  text-decoration: none; /* bez podkreślenia */
+  color: #475569; /* kolor linków */
+  font-weight: 500; /* lekko pogrubione */
+  transition: 0.3s; /* płynne przejście */
+}
+
+/* efekt po najechaniu na link */
+.nawigacja li a:hover {
+  color: #7c6f8f; /* zmiana koloru */
+}
+
+/* tekst copyright */
+footer p {
+  margin-top: 10px; /* odstęp od góry */
+  font-size: 16px; /*czcionka*/
+  color: #94a3b8; /* jaśniejszy kolor */
+}
+
+/* klasa ukrywająca element */
+.ukryte {
+  display: none;
+}
+
+/* animacja zwykłego pojawienia się */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* animacja pojawienia się z ruchem do góry */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* responsywnosc dla telefonów */
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .lewa {
+    width: 100%;
+  }
+
+  .lewa h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+    line-height: 1.1;
+  }
+
+  .lewa p {
+    max-width: 100%;
+    font-size: 20px;
+  }
+
+  .kontener {
+    width: 100%;
+    max-width: 100%;
+    padding-top: 0;
+  }
+
+  .wyzwania,
+  .historia {
+    padding: 20px 12px;
+  }
+
+  #wyzwanie h2 {
+    font-size: 17px;
+    padding-top: 15px;
+  }
+
+  #tresc {
+    font-size: 22px;
+    line-height: 1.2;
+    font-style: italic;
+  }
+
+  .akcje {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .przycisk {
+    width: 100%;
+    font-size: 16px;
+    padding: 14px 18px;
+  }
+
+  .historia h3 {
+    font-size: 20px;
+  }
+
+  #lista li {
+    font-size: 17px;
+    padding: 12px 14px;
+  }
+
+  footer {
+    margin-top: 20px;
+    font-size: 16px;
+    padding-top: 15px;
+  }
+
+  .nawigacja {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .nawigacja li a {
+    font-size: 16px;
+  }
+
+  footer p {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+}
