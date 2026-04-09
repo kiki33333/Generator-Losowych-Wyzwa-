@@ -1,0 +1,1 @@
+# Generator-Losowych-Wyzwa-
